@@ -31,10 +31,10 @@ All 8 operations and all 9 attributes are placed in exactly one class.
 ## Task 2: UML Class Diagram Refactoring
 
 ### Diagram A: Before Refactoring
-![Diagram A - Before](SDA%20LAB6/Diagram1.png)
+![Diagram A - Before](SDA%20LAB6/Diagram1 .png)
 
 ### Diagram B: After Refactoring
-![Diagram B - After](SDA%20LAB6/Diagram2.png)
+![Diagram B - After](SDA%20LAB6/Diagram2 .png)
 
 Associations (with multiplicity):
 - `StudentAccommodation` 1 --- * `FinanceAndBilling` (a student is billed many times)
@@ -49,7 +49,7 @@ Associations (with multiplicity):
 
 Flow: Record Student Daily Meal Attendance -> Calculate Total Meals Consumed -> Compute Monthly Mess Bill -> Print Fee Receipt
 
-![Diagram C - Activity Diagram](SDA%20LAB6/Diagram3.png)
+![Diagram C - Activity Diagram](SDA%20LAB6/Diagram3 .png)
 
 **Data hand-off:** `attendanceRecords[]` feeds into the meal calculation, `totalMeals` feeds into the bill computation, and `monthlyBill` feeds into the receipt printing. The output of each step is the direct input of the next.
 
